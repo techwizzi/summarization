@@ -1,0 +1,503 @@
+00:00:00.000 --> 00:00:25.000
+<v Priya Nair>Before we dive in, does anyone have blockers from last week?</v>
+ 
+00:00:25.000 --> 00:00:50.000
+<v Lina Park>Let's kick this off and confirm today's objectives.</v>
+ 
+00:00:50.000 --> 00:01:15.000
+<v Lina Park>The main goal today is to align on scope and timelines.</v>
+ 
+00:01:15.000 --> 00:01:40.000
+<v Alex Chen>Before we dive in, does anyone have blockers from last week?</v>
+ 
+00:01:40.000 --> 00:02:05.000
+<v Priya Nair>Action item: follow up with the security team.</v>
+ 
+00:02:05.000 --> 00:02:30.000
+<v Alex Chen>I disagree slightly with that approach because it adds operational risk.</v>
+ 
+00:02:30.000 --> 00:02:55.000
+<v Jordan Lee>We are aligned to move forward with this design.</v>
+ 
+00:02:55.000 --> 00:03:20.000
+<v Alex Chen>I think this is acceptable if we document the trade-offs clearly.</v>
+ 
+00:03:20.000 --> 00:03:45.000
+<v Jordan Lee>From a technical standpoint, that assumption may not hold in production.</v>
+ 
+00:03:45.000 --> 00:04:10.000
+<v Priya Nair>I'll take an action item to update the documentation.</v>
+ 
+00:04:10.000 --> 00:04:35.000
+<v Samuel Wright>That sounds good, but what's the impact on downstream teams?</v>
+ 
+00:04:35.000 --> 00:05:00.000
+<v Samuel Wright>We need to be careful not to overcommit on this milestone.</v>
+ 
+00:05:00.000 --> 00:05:25.000
+<v Maria Gomez>I think this is acceptable if we document the trade-offs clearly.</v>
+ 
+00:05:25.000 --> 00:05:50.000
+<v Priya Nair>Let's go with option A and revisit if metrics degrade.</v>
+ 
+00:05:50.000 --> 00:06:15.000
+<v Samuel Wright>I'll own the proof of concept and share results.</v>
+ 
+00:06:15.000 --> 00:06:40.000
+<v Jordan Lee>I disagree slightly with that approach because it adds operational risk.</v>
+ 
+00:06:40.000 --> 00:07:05.000
+<v Priya Nair>We need to be careful not to overcommit on this milestone.</v>
+ 
+00:07:05.000 --> 00:07:30.000
+<v Lina Park>From a technical standpoint, that assumption may not hold in production.</v>
+ 
+00:07:30.000 --> 00:07:55.000
+<v Alex Chen>I disagree slightly with that approach because it adds operational risk.</v>
+ 
+00:07:55.000 --> 00:08:20.000
+<v Samuel Wright>Action item: follow up with the security team.</v>
+ 
+00:08:20.000 --> 00:08:45.000
+<v Jordan Lee>Let's go with option A and revisit if metrics degrade.</v>
+ 
+00:08:45.000 --> 00:09:10.000
+<v Alex Chen>From a technical standpoint, that assumption may not hold in production.</v>
+ 
+00:09:10.000 --> 00:09:35.000
+<v Alex Chen>That sounds good, but what's the impact on downstream teams?</v>
+ 
+00:09:35.000 --> 00:10:00.000
+<v Alex Chen>I disagree slightly with that approach because it adds operational risk.</v>
+ 
+00:10:00.000 --> 00:10:25.000
+<v Priya Nair>I'll take an action item to update the documentation.</v>
+ 
+00:10:25.000 --> 00:10:50.000
+<v Priya Nair>From a technical standpoint, that assumption may not hold in production.</v>
+ 
+00:10:50.000 --> 00:11:15.000
+<v Priya Nair>That sounds good, but what's the impact on downstream teams?</v>
+ 
+00:11:15.000 --> 00:11:40.000
+<v Jordan Lee>We'll defer this item to the next sprint.</v>
+ 
+00:11:40.000 --> 00:12:05.000
+<v Priya Nair>We need to be careful not to overcommit on this milestone.</v>
+ 
+00:12:05.000 --> 00:12:30.000
+<v Samuel Wright>Can someone capture this decision in the work item?</v>
+ 
+00:12:30.000 --> 00:12:55.000
+<v Alex Chen>From a technical standpoint, that assumption may not hold in production.</v>
+ 
+00:12:55.000 --> 00:13:20.000
+<v Alex Chen>We need to be careful not to overcommit on this milestone.</v>
+ 
+00:13:20.000 --> 00:13:45.000
+<v Alex Chen>That sounds good, but what's the impact on downstream teams?</v>
+ 
+00:13:45.000 --> 00:14:10.000
+<v Jordan Lee>From a technical standpoint, that assumption may not hold in production.</v>
+ 
+00:14:10.000 --> 00:14:35.000
+<v Priya Nair>We are aligned to move forward with this design.</v>
+ 
+00:14:35.000 --> 00:15:00.000
+<v Priya Nair>I think this is acceptable if we document the trade-offs clearly.</v>
+ 
+00:15:00.000 --> 00:15:25.000
+<v Priya Nair>I disagree slightly with that approach because it adds operational risk.</v>
+ 
+00:15:25.000 --> 00:15:50.000
+<v Priya Nair>I think this is acceptable if we document the trade-offs clearly.</v>
+ 
+00:15:50.000 --> 00:16:15.000
+<v Samuel Wright>That sounds good, but what's the impact on downstream teams?</v>
+ 
+00:16:15.000 --> 00:16:40.000
+<v Maria Gomez>Action item: follow up with the security team.</v>
+ 
+00:16:40.000 --> 00:17:05.000
+<v Jordan Lee>From a technical standpoint, that assumption may not hold in production.</v>
+ 
+00:17:05.000 --> 00:17:30.000
+<v Jordan Lee>We'll defer this item to the next sprint.</v>
+ 
+00:17:30.000 --> 00:17:55.000
+<v Samuel Wright>I disagree slightly with that approach because it adds operational risk.</v>
+ 
+00:17:55.000 --> 00:18:20.000
+<v Alex Chen>That sounds good, but what's the impact on downstream teams?</v>
+ 
+00:18:20.000 --> 00:18:45.000
+<v Jordan Lee>Can someone capture this decision in the work item?</v>
+ 
+00:18:45.000 --> 00:19:10.000
+<v Alex Chen>I think this is acceptable if we document the trade-offs clearly.</v>
+ 
+00:19:10.000 --> 00:19:35.000
+<v Maria Gomez>That sounds good, but what's the impact on downstream teams?</v>
+ 
+00:19:35.000 --> 00:20:00.000
+<v Jordan Lee>We need to be careful not to overcommit on this milestone.</v>
+ 
+00:20:00.000 --> 00:20:25.000
+<v Maria Gomez>We are aligned to move forward with this design.</v>
+ 
+00:20:25.000 --> 00:20:50.000
+<v Lina Park>Can someone capture this decision in the work item?</v>
+ 
+00:20:50.000 --> 00:21:15.000
+<v Lina Park>I think this is acceptable if we document the trade-offs clearly.</v>
+ 
+00:21:15.000 --> 00:21:40.000
+<v Maria Gomez>We need to be careful not to overcommit on this milestone.</v>
+ 
+00:21:40.000 --> 00:22:05.000
+<v Alex Chen>I think this is acceptable if we document the trade-offs clearly.</v>
+ 
+00:22:05.000 --> 00:22:30.000
+<v Jordan Lee>We need to be careful not to overcommit on this milestone.</v>
+ 
+00:22:30.000 --> 00:22:55.000
+<v Samuel Wright>I'll own the proof of concept and share results.</v>
+ 
+00:22:55.000 --> 00:23:20.000
+<v Alex Chen>We'll defer this item to the next sprint.</v>
+ 
+00:23:20.000 --> 00:23:45.000
+<v Priya Nair>From a technical standpoint, that assumption may not hold in production.</v>
+ 
+00:23:45.000 --> 00:24:10.000
+<v Lina Park>That sounds good, but what's the impact on downstream teams?</v>
+ 
+00:24:10.000 --> 00:24:35.000
+<v Maria Gomez>From a technical standpoint, that assumption may not hold in production.</v>
+ 
+00:24:35.000 --> 00:25:00.000
+<v Priya Nair>Action item: follow up with the security team.</v>
+ 
+00:25:00.000 --> 00:25:25.000
+<v Alex Chen>That sounds good, but what's the impact on downstream teams?</v>
+ 
+00:25:25.000 --> 00:25:50.000
+<v Maria Gomez>That sounds good, but what's the impact on downstream teams?</v>
+ 
+00:25:50.000 --> 00:26:15.000
+<v Samuel Wright>We are aligned to move forward with this design.</v>
+ 
+00:26:15.000 --> 00:26:40.000
+<v Lina Park>That sounds good, but what's the impact on downstream teams?</v>
+ 
+00:26:40.000 --> 00:27:05.000
+<v Alex Chen>Action item: follow up with the security team.</v>
+ 
+00:27:05.000 --> 00:27:30.000
+<v Jordan Lee>We need to be careful not to overcommit on this milestone.</v>
+ 
+00:27:30.000 --> 00:27:55.000
+<v Lina Park>We need to be careful not to overcommit on this milestone.</v>
+ 
+00:27:55.000 --> 00:28:20.000
+<v Jordan Lee>That sounds good, but what's the impact on downstream teams?</v>
+ 
+00:28:20.000 --> 00:28:45.000
+<v Jordan Lee>We need to be careful not to overcommit on this milestone.</v>
+ 
+00:28:45.000 --> 00:29:10.000
+<v Maria Gomez>We are aligned to move forward with this design.</v>
+ 
+00:29:10.000 --> 00:29:35.000
+<v Lina Park>That sounds good, but what's the impact on downstream teams?</v>
+ 
+00:29:35.000 --> 00:30:00.000
+<v Samuel Wright>That sounds good, but what's the impact on downstream teams?</v>
+ 
+00:30:00.000 --> 00:30:25.000
+<v Samuel Wright>From a technical standpoint, that assumption may not hold in production.</v>
+ 
+00:30:25.000 --> 00:30:50.000
+<v Samuel Wright>That sounds good, but what's the impact on downstream teams?</v>
+ 
+00:30:50.000 --> 00:31:15.000
+<v Maria Gomez>I'll own the proof of concept and share results.</v>
+ 
+00:31:15.000 --> 00:31:40.000
+<v Samuel Wright>That sounds good, but what's the impact on downstream teams?</v>
+ 
+00:31:40.000 --> 00:32:05.000
+<v Lina Park>Let's go with option A and revisit if metrics degrade.</v>
+ 
+00:32:05.000 --> 00:32:30.000
+<v Priya Nair>I think this is acceptable if we document the trade-offs clearly.</v>
+ 
+00:32:30.000 --> 00:32:55.000
+<v Maria Gomez>I think this is acceptable if we document the trade-offs clearly.</v>
+ 
+00:32:55.000 --> 00:33:20.000
+<v Jordan Lee>I'll own the proof of concept and share results.</v>
+ 
+00:33:20.000 --> 00:33:45.000
+<v Maria Gomez>We need to be careful not to overcommit on this milestone.</v>
+ 
+00:33:45.000 --> 00:34:10.000
+<v Lina Park>I disagree slightly with that approach because it adds operational risk.</v>
+ 
+00:34:10.000 --> 00:34:35.000
+<v Samuel Wright>We need to be careful not to overcommit on this milestone.</v>
+ 
+00:34:35.000 --> 00:35:00.000
+<v Alex Chen>We are aligned to move forward with this design.</v>
+ 
+00:35:00.000 --> 00:35:25.000
+<v Alex Chen>I'll own the proof of concept and share results.</v>
+ 
+00:35:25.000 --> 00:35:50.000
+<v Alex Chen>I think this is acceptable if we document the trade-offs clearly.</v>
+ 
+00:35:50.000 --> 00:36:15.000
+<v Jordan Lee>We need to be careful not to overcommit on this milestone.</v>
+ 
+00:36:15.000 --> 00:36:40.000
+<v Samuel Wright>That sounds good, but what's the impact on downstream teams?</v>
+ 
+00:36:40.000 --> 00:37:05.000
+<v Samuel Wright>That sounds good, but what's the impact on downstream teams?</v>
+ 
+00:37:05.000 --> 00:37:30.000
+<v Maria Gomez>I'll own the proof of concept and share results.</v>
+ 
+00:37:30.000 --> 00:37:55.000
+<v Jordan Lee>Decision noted: we will prioritize reliability over speed.</v>
+ 
+00:37:55.000 --> 00:38:20.000
+<v Lina Park>I disagree slightly with that approach because it adds operational risk.</v>
+ 
+00:38:20.000 --> 00:38:45.000
+<v Lina Park>We need to be careful not to overcommit on this milestone.</v>
+ 
+00:38:45.000 --> 00:39:10.000
+<v Maria Gomez>I think this is acceptable if we document the trade-offs clearly.</v>
+ 
+00:39:10.000 --> 00:39:35.000
+<v Jordan Lee>Action item: follow up with the security team.</v>
+ 
+00:39:35.000 --> 00:40:00.000
+<v Alex Chen>That sounds good, but what's the impact on downstream teams?</v>
+ 
+00:40:00.000 --> 00:40:25.000
+<v Alex Chen>That sounds good, but what's the impact on downstream teams?</v>
+ 
+00:40:25.000 --> 00:40:50.000
+<v Maria Gomez>Let's go with option A and revisit if metrics degrade.</v>
+ 
+00:40:50.000 --> 00:41:15.000
+<v Jordan Lee>That sounds good, but what's the impact on downstream teams?</v>
+ 
+00:41:15.000 --> 00:41:40.000
+<v Alex Chen>I'll own the proof of concept and share results.</v>
+ 
+00:41:40.000 --> 00:42:05.000
+<v Alex Chen>That sounds good, but what's the impact on downstream teams?</v>
+ 
+00:42:05.000 --> 00:42:30.000
+<v Alex Chen>From a technical standpoint, that assumption may not hold in production.</v>
+ 
+00:42:30.000 --> 00:42:55.000
+<v Jordan Lee>We need to be careful not to overcommit on this milestone.</v>
+ 
+00:42:55.000 --> 00:43:20.000
+<v Maria Gomez>I think this is acceptable if we document the trade-offs clearly.</v>
+ 
+00:43:20.000 --> 00:43:45.000
+<v Jordan Lee>We'll defer this item to the next sprint.</v>
+ 
+00:43:45.000 --> 00:44:10.000
+<v Maria Gomez>We need to be careful not to overcommit on this milestone.</v>
+ 
+00:44:10.000 --> 00:44:35.000
+<v Lina Park>I disagree slightly with that approach because it adds operational risk.</v>
+ 
+00:44:35.000 --> 00:45:00.000
+<v Priya Nair>I disagree slightly with that approach because it adds operational risk.</v>
+ 
+00:45:00.000 --> 00:45:25.000
+<v Alex Chen>From a technical standpoint, that assumption may not hold in production.</v>
+ 
+00:45:25.000 --> 00:45:50.000
+<v Samuel Wright>Action item: follow up with the security team.</v>
+ 
+00:45:50.000 --> 00:46:15.000
+<v Samuel Wright>That sounds good, but what's the impact on downstream teams?</v>
+ 
+00:46:15.000 --> 00:46:40.000
+<v Lina Park>We are aligned to move forward with this design.</v>
+ 
+00:46:40.000 --> 00:47:05.000
+<v Jordan Lee>We need to be careful not to overcommit on this milestone.</v>
+ 
+00:47:05.000 --> 00:47:30.000
+<v Priya Nair>I disagree slightly with that approach because it adds operational risk.</v>
+ 
+00:47:30.000 --> 00:47:55.000
+<v Alex Chen>I'll take an action item to update the documentation.</v>
+ 
+00:47:55.000 --> 00:48:20.000
+<v Alex Chen>I think this is acceptable if we document the trade-offs clearly.</v>
+ 
+00:48:20.000 --> 00:48:45.000
+<v Maria Gomez>I disagree slightly with that approach because it adds operational risk.</v>
+ 
+00:48:45.000 --> 00:49:10.000
+<v Maria Gomez>I think this is acceptable if we document the trade-offs clearly.</v>
+ 
+00:49:10.000 --> 00:49:35.000
+<v Jordan Lee>We'll defer this item to the next sprint.</v>
+ 
+00:49:35.000 --> 00:50:00.000
+<v Priya Nair>Can someone capture this decision in the work item?</v>
+ 
+00:50:00.000 --> 00:50:25.000
+<v Lina Park>From a technical standpoint, that assumption may not hold in production.</v>
+ 
+00:50:25.000 --> 00:50:50.000
+<v Alex Chen>We need to be careful not to overcommit on this milestone.</v>
+ 
+00:50:50.000 --> 00:51:15.000
+<v Priya Nair>That sounds good, but what's the impact on downstream teams?</v>
+ 
+00:51:15.000 --> 00:51:40.000
+<v Lina Park>We need to be careful not to overcommit on this milestone.</v>
+ 
+00:51:40.000 --> 00:52:05.000
+<v Jordan Lee>I'll take an action item to update the documentation.</v>
+ 
+00:52:05.000 --> 00:52:30.000
+<v Maria Gomez>We are aligned to move forward with this design.</v>
+ 
+00:52:30.000 --> 00:52:55.000
+<v Priya Nair>That sounds good, but what's the impact on downstream teams?</v>
+ 
+00:52:55.000 --> 00:53:20.000
+<v Alex Chen>From a technical standpoint, that assumption may not hold in production.</v>
+ 
+00:53:20.000 --> 00:53:45.000
+<v Maria Gomez>I think this is acceptable if we document the trade-offs clearly.</v>
+ 
+00:53:45.000 --> 00:54:10.000
+<v Jordan Lee>Can someone capture this decision in the work item?</v>
+ 
+00:54:10.000 --> 00:54:35.000
+<v Jordan Lee>We need to be careful not to overcommit on this milestone.</v>
+ 
+00:54:35.000 --> 00:55:00.000
+<v Samuel Wright>That sounds good, but what's the impact on downstream teams?</v>
+ 
+00:55:00.000 --> 00:55:25.000
+<v Samuel Wright>Let's go with option A and revisit if metrics degrade.</v>
+ 
+00:55:25.000 --> 00:55:50.000
+<v Priya Nair>From a technical standpoint, that assumption may not hold in production.</v>
+ 
+00:55:50.000 --> 00:56:15.000
+<v Maria Gomez>Action item: follow up with the security team.</v>
+ 
+00:56:15.000 --> 00:56:40.000
+<v Lina Park>That sounds good, but what's the impact on downstream teams?</v>
+ 
+00:56:40.000 --> 00:57:05.000
+<v Alex Chen>I think this is acceptable if we document the trade-offs clearly.</v>
+ 
+00:57:05.000 --> 00:57:30.000
+<v Samuel Wright>I disagree slightly with that approach because it adds operational risk.</v>
+ 
+00:57:30.000 --> 00:57:55.000
+<v Samuel Wright>I think this is acceptable if we document the trade-offs clearly.</v>
+ 
+00:57:55.000 --> 00:58:20.000
+<v Alex Chen>We are aligned to move forward with this design.</v>
+ 
+00:58:20.000 --> 00:58:45.000
+<v Samuel Wright>From a technical standpoint, that assumption may not hold in production.</v>
+ 
+00:58:45.000 --> 00:59:10.000
+<v Priya Nair>From a technical standpoint, that assumption may not hold in production.</v>
+ 
+00:59:10.000 --> 00:59:35.000
+<v Lina Park>We need to be careful not to overcommit on this milestone.</v>
+ 
+00:59:35.000 --> 01:00:00.000
+<v Priya Nair>I disagree slightly with that approach because it adds operational risk.</v>
+ 
+01:00:00.000 --> 01:00:25.000
+<v Alex Chen>I'll take an action item to update the documentation.</v>
+ 
+01:00:25.000 --> 01:00:50.000
+<v Alex Chen>That sounds good, but what's the impact on downstream teams?</v>
+ 
+01:00:50.000 --> 01:01:15.000
+<v Samuel Wright>Decision noted: we will prioritize reliability over speed.</v>
+ 
+01:01:15.000 --> 01:01:40.000
+<v Samuel Wright>That sounds good, but what's the impact on downstream teams?</v>
+ 
+01:01:40.000 --> 01:02:05.000
+<v Alex Chen>I think this is acceptable if we document the trade-offs clearly.</v>
+ 
+01:02:05.000 --> 01:02:30.000
+<v Maria Gomez>I'll take an action item to update the documentation.</v>
+ 
+01:02:30.000 --> 01:02:55.000
+<v Alex Chen>From a technical standpoint, that assumption may not hold in production.</v>
+ 
+01:02:55.000 --> 01:03:20.000
+<v Priya Nair>That sounds good, but what's the impact on downstream teams?</v>
+ 
+01:03:20.000 --> 01:03:45.000
+<v Jordan Lee>From a technical standpoint, that assumption may not hold in production.</v>
+ 
+01:03:45.000 --> 01:04:10.000
+<v Maria Gomez>Decision noted: we will prioritize reliability over speed.</v>
+ 
+01:04:10.000 --> 01:04:35.000
+<v Samuel Wright>I'll own the proof of concept and share results.</v>
+ 
+01:04:35.000 --> 01:05:00.000
+<v Alex Chen>That sounds good, but what's the impact on downstream teams?</v>
+ 
+01:05:00.000 --> 01:05:25.000
+<v Maria Gomez>That sounds good, but what's the impact on downstream teams?</v>
+ 
+01:05:25.000 --> 01:05:50.000
+<v Alex Chen>I think this is acceptable if we document the trade-offs clearly.</v>
+ 
+01:05:50.000 --> 01:06:15.000
+<v Alex Chen>From a technical standpoint, that assumption may not hold in production.</v>
+ 
+01:06:15.000 --> 01:06:40.000
+<v Lina Park>I'll take an action item to update the documentation.</v>
+ 
+01:06:40.000 --> 01:07:05.000
+<v Maria Gomez>We are aligned to move forward with this design.</v>
+ 
+01:07:05.000 --> 01:07:30.000
+<v Maria Gomez>I disagree slightly with that approach because it adds operational risk.</v>
+ 
+01:07:30.000 --> 01:07:55.000
+<v Jordan Lee>I think this is acceptable if we document the trade-offs clearly.</v>
+ 
+01:07:55.000 --> 01:08:20.000
+<v Maria Gomez>That sounds good, but what's the impact on downstream teams?</v>
+ 
+01:08:20.000 --> 01:08:45.000
+<v Maria Gomez>Action item: follow up with the security team.</v>
+ 
+01:08:45.000 --> 01:09:10.000
+<v Priya Nair>I think this is acceptable if we document the trade-offs clearly.</v>
+ 
+01:09:10.000 --> 01:09:35.000
+<v Samuel Wright>That sounds good, but what's the impact on downstream teams?</v>
+ 
+01:09:35.000 --> 01:10:00.000
+<v Samuel Wright>Let's go with option A and revisit if metrics degrade.</v>
